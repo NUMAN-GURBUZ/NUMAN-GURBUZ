@@ -68,4 +68,4 @@ Gerçek zamanlı hava durumu verilerini WebSockets üzerinden kullanıcılara ul
 
 ### 📫 Bağlantı Kur
 - **DevSecOps** ve **Sistem Tasarımı** üzerine konuşmayı seviyorum.
-- [LinkedIn Profilim](#) | [E-posta Adresim](#)
+- [LinkedIn Profilim](https://www.linkedin.com/in/numan-g%C3%BCrb%C3%BCz-2a2646293/) | [E-posta Adresim](numangurbuz11@hotmail.com)
